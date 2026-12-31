@@ -1,0 +1,41 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Faizan Mulla - Full-Stack, Android (Kotlin), Local-First AI and Business Systems">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2647"/>
+      <stop offset="52%" stop-color="#0F4C3A"/>
+      <stop offset="100%" stop-color="#145A46"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Main wave background -->
+  <path d="M0,0 L1200,0 L1200,175 Q900,225 600,180 Q300,135 0,185 Z" fill="url(#bg)"/>
+  <path d="M0,0 L1200,0 L1200,175 Q900,225 600,180 Q300,135 0,185 Z" fill="url(#grid)"/>
+
+  <!-- Subtle decorative accent wave -->
+  <path d="M0,170 Q300,120 600,168 Q900,216 1200,160 L1200,178 Q900,228 600,183 Q300,138 0,188 Z" fill="#10B981" fill-opacity="0.22"/>
+
+  <!-- Subtle radial highlights -->
+  <circle cx="160" cy="40" r="140" fill="#10B981" fill-opacity="0.09"/>
+  <circle cx="1050" cy="130" r="170" fill="#38BDF8" fill-opacity="0.07"/>
+
+  <!-- Top accent line -->
+  <rect x="260" y="34" width="680" height="2" rx="1" fill="url(#glow)"/>
+
+  <!-- Title -->
+  <text x="600" y="96" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="1.2">
+    Faizan Mulla
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="136" text-anchor="middle" fill="#D4E9E2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.4">
+    Full-Stack  •  Android (Kotlin)  •  Local-First AI &amp; Business Systems
+  </text>
+</svg>
