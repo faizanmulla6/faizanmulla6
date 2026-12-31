@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2647,50:0F4C3A,100:145A46&height=200&section=header&text=Faizan%20Mulla&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Android%20%28Kotlin%29%20%E2%80%A2%20Local-First%20AI%20%26%20Business%20Systems&descSize=18&descAlignY=60&descColor=D4E9E2" width="100%" alt="Faizan Mulla Banner" />
+<img src="./assets/header.svg" width="100%" alt="Faizan Mulla Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/faizanmulla6">
@@ -20,15 +20,7 @@
 
 <!-- Contact Badges -->
 <p>
-  <a href="https://www.linkedin.com/in/faizanmulla6/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-faizanmulla6-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:Faizanmulla6@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Faizanmulla6%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="tel:+918892983378">
-    <img src="https://img.shields.io/badge/Mobile-%2B91%208892983378-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Mobile" />
-  </a>
+  <a href="https://www.linkedin.com/in/faizanmulla6/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-faizanmulla6-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:Faizanmulla6@gmail.com"><img src="https://img.shields.io/badge/Email-Faizanmulla6%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="tel:+918892983378"><img src="https://img.shields.io/badge/Mobile-%2B91%208892983378-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Mobile" /></a>
 </p>
 
 </div>
@@ -179,6 +171,6 @@ I regularly study and build upon open-source projects in Islamic tech and Androi
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:145A46,50:0F4C3A,100:0A2647&height=110&section=footer" width="100%" alt="Footer wave" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer wave" />
   <sub>Built with focus & purpose · <b><a href="https://github.com/faizanmulla6">@faizanmulla6</a></b></sub>
 </div>
