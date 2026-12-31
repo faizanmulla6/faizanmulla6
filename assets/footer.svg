@@ -1,0 +1,11 @@
+<svg width="1200" height="100" viewBox="0 0 1200 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#145A46"/>
+      <stop offset="50%" stop-color="#0F4C3A"/>
+      <stop offset="100%" stop-color="#0A2647"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,42 Q300,82 600,38 Q900,-6 1200,40 L1200,100 L0,100 Z" fill="#10B981" fill-opacity="0.22"/>
+  <path d="M0,52 Q300,90 600,48 Q900,6 1200,50 L1200,100 L0,100 Z" fill="url(#fbg)"/>
+</svg>
